@@ -28,8 +28,7 @@ NUMERIC_FEATURES = ["Qtd.", "dose_valor", "tem_dose"]
 DOSE_PATTERN = re.compile(r"(\d+[.,]?\d*)\s*(MG|ML|MCG|G|UI)\b", re.IGNORECASE)
 
 
-def converter_data_os(serie: pd.Series) -> pd.Series:
-    """Converte datas textuais, datetime e números seriais do Excel."""
+def converter_data_os(serie: pd.Series) -> pd.Series
     if pd.api.types.is_numeric_dtype(serie):
         return pd.to_datetime(serie, errors="coerce", unit="D", origin="1899-12-30")
     return pd.to_datetime(serie, errors="coerce", dayfirst=True)

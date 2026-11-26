@@ -111,7 +111,7 @@ def run_forecast(
     output_dir: str | Path,
     progress: Callable[[tuple[str, str]], object] | None = None,
 ) -> dict[str, object]:
-    """Treina, valida e prevê; importar este módulo não inicia processamento."""
+    """Treina, valida e preve."""
 
     def report(message: str) -> None:
         if progress:
